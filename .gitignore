@@ -1,0 +1,23 @@
+# CineFlow — Mobile & Desktop
+coding/
+CineFlowMobile_backup_*/
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.idea/
+**/__pycache__/
+*.apk
+*.aab
+*.dll
+*.mp3
+*.srt
+*.jks
+*.keystore
+**/local.properties
+**/cineflow_state.json
+**/cineflow_meta_cache.json
+**/subs_cache/
+**/thumb_cache/
+**/test_hi.mp3
+.DS_Store
+Thumbs.db
